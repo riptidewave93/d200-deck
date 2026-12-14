@@ -13,8 +13,8 @@ PKG_VERSION ?= $(if $(TAG),$(TAG:v%=%),0.0.0~git$(shell git show -s --format=%cd
 NFPM_VERSION := v2.48.0
 WINRES_VERSION := v0.3.3
 # The website builds its WebAssembly with TinyGo
-TINYGO_IMAGE ?= docker.io/tinygo/tinygo:0.43.0
-WASMTIME_VERSION := v50.0.0
+TINYGO_IMAGE ?= docker.io/tinygo/tinygo:0.45.0
+WASMTIME_VERSION := v50.0.4
 
 REPO_DIR := $(shell dirname $(realpath $(firstword $(MAKEFILE_LIST))))
 ifneq ($(DOCKER),)
